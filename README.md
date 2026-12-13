@@ -2,7 +2,7 @@
 
 A small, dependency-free web app for creating gradient wallpapers.
 
-**Live:** https://m8ai.github.io/n1/
+**Live:** https://m8ai.github.io/wallpaper_gen/
 
 - Mesh, linear and radial gradients with 2–5 colors
 - Optional patterns: silk, orbs, waves, rings, lines, grid, dots
